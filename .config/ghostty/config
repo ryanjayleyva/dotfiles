@@ -1,0 +1,55 @@
+# Minimal macOS window
+title = " "
+macos-titlebar-proxy-icon = hidden
+macos-window-buttons = hidden
+macos-titlebar-style = transparent
+
+# Font
+font-family = CaskaydiaMono Nerd Font Mono
+font-size = 18
+font-thicken = true
+font-feature = -calt
+
+# Cursor
+cursor-style = block
+adjust-cursor-thickness = 50%
+cursor-style-blink = false
+cursor-color = #80a0ff
+cursor-text = #000000
+
+# Prevent shell integration from forcing a thin bar cursor
+shell-integration-features = no-cursor
+
+# Terminal padding
+window-padding-x = 12
+window-padding-y = 0, 8
+window-padding-balance = true
+
+# Disable terminal bell indicator
+bell-features = no-title, no-attention
+
+# Colors
+background = #000000
+foreground = #ffffff
+
+# Selection
+selection-background = #404040
+selection-foreground = #ffffff
+
+# ANSI Palette
+palette = 0=#000000
+palette = 1=#ffa0a0
+palette = 2=#60ff60
+palette = 3=#ffff60
+palette = 4=#80a0ff
+palette = 5=#ff80ff
+palette = 6=#40ffff
+palette = 7=#c0c0c0
+palette = 8=#606060
+palette = 9=#ffa500
+palette = 10=#60ff60
+palette = 11=#ffff80
+palette = 12=#80a0ff
+palette = 13=#ff80ff
+palette = 14=#40ffff
+palette = 15=#ffffff
