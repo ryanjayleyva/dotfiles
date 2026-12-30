@@ -267,7 +267,4 @@ for tab_number = 1, 9 do
 	})
 end
 
--- agent-deck: add its bindings to the table that is returned below.
-require("agent-deck.integrations.wezterm").apply_to_config(config, {})
-
 return config
