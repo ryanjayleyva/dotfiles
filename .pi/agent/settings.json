@@ -16,13 +16,18 @@
   "fullscreenExitOutput": "transcript",
   "fullscreenScrollbar": "hidden",
   "fullscreenWheelScrollLines": "auto",
+  "showHardwareCursor": true,
   "compaction": {
     "enabled": true
   },
+  "tools": [
+    "grep",
+    "find",
+    "ls"
+  ],
   "warnings": {
     "anthropicExtraUsage": false
   },
-  "showHardwareCursor": true,
   "packages": [
     "npm:pi-web-access",
     "npm:pi-lens",
