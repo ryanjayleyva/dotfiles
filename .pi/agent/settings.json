@@ -26,7 +26,7 @@
   "packages": [
     "npm:pi-web-access",
     "npm:pi-lens",
-    "npm:pi-herdr-agents"
+    "npm:pi-herdsman"
   ],
   "transport": "auto",
   "radiusIntroShown": false,
@@ -34,6 +34,6 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
     "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.9.0",
-    "{\"source\":\"npm:pi-herdr-agents\",\"scope\":\"user\"}": "3.12.1"
+    "{\"source\":\"npm:pi-herdsman\",\"scope\":\"user\"}": "0.62.0"
   }
 }
