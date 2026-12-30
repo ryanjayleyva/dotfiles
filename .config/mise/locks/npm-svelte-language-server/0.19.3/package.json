@@ -2,6 +2,6 @@
   "name": "mise-npm-install",
   "private": true,
   "dependencies": {
-    "@astrojs/language-server": "2.17.4"
+    "svelte-language-server": "0.19.3"
   }
 }

@@ -9,13 +9,13 @@ importers:
   .:
     dependencies:
       '@celigo/celigo-cli':
-        specifier: 2026.12.4
-        version: 2026.12.4
+        specifier: 2026.12.5
+        version: 2026.12.5
 
 packages:
 
-  '@celigo/celigo-cli@2026.12.4':
-    resolution: {integrity: sha512-7pcMwuUtFjCX8fQ5zMUBAlLiY4Tt3WEX3chNCgnhvAUBrAfU8BQwpyQhU3bxaQ4goL8noTCcb4vLkWTWzMbK2w==}
+  '@celigo/celigo-cli@2026.12.5':
+    resolution: {integrity: sha512-fnstTdWUs2w2B+BwuFdH7TGGbmoplMYaQVCRtQoHRkkbx9Eesc2u/NCxVfvU+8Fc2AVuvohjd2rsk24G71Kc1Q==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -37,7 +37,7 @@ packages:
 
 snapshots:
 
-  '@celigo/celigo-cli@2026.12.4':
+  '@celigo/celigo-cli@2026.12.5':
     dependencies:
       '@vercel/detect-agent': 2.0.0
       chalk: 6.0.1

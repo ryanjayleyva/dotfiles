@@ -69,14 +69,14 @@ url = "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_darwi
 url_api = "https://api.github.com/repos/mvdan/sh/releases/assets/817762072"
 
 [[tools."aqua:tombi-toml/tombi"]]
-version = "1.12.1"
+version = "1.12.10"
 backend = "aqua:tombi-toml/tombi"
 specifiers = ["latest"]
 
 [tools."aqua:tombi-toml/tombi"."platforms.macos-arm64"]
-checksum = "sha256:1ca8be7d5be04c18287559d5021056e85669e36d3e770e65eff5b1674bbbf21e"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645847"
+checksum = "sha256:5eb6e8b18ecfb828964ec1ca51763f6039a760768bdbcc1c458b2b4efd3f183e"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.10/tombi-cli-1.12.10-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/958006593"
 provenance = "github-attestations"
 
 [[tools.bun]]
@@ -129,8 +129,8 @@ checksum = "sha256:61736b6519adcc3142aba5a7cffe0763cd750f96b58a27ea4c95f109d9fe6
 url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-darwin-arm64.tar.gz"
 
 [[tools."npm:@astrojs/language-server"]]
-version = "2.17.4"
-aube = { path = "locks/npm-astrojs-language-server/2.17.4", digest = "sha256:de615318c7665e9ef1ed33cf8deac8b59f01981332489b2fbd5e9333f668dad3" }
+version = "2.17.5"
+aube = { path = "locks/npm-astrojs-language-server/2.17.5", digest = "sha256:77549c3d15900169b07c39cae6e9459401ba752c7d7c6b0251ed7c372e4ed43d" }
 backend = "npm:@astrojs/language-server"
 specifiers = ["latest"]
 
@@ -138,14 +138,14 @@ specifiers = ["latest"]
 repository = "github.com/withastro/astro"
 
 [[tools."npm:@celigo/celigo-cli"]]
-version = "2026.12.4"
-aube = { path = "locks/npm-celigo-celigo-cli/2026.12.4", digest = "sha256:89e8edb6b3ec08036f0c30dfe33926cfcfe0e99f4157a04e7af44ff415cc726d" }
+version = "2026.12.5"
+aube = { path = "locks/npm-celigo-celigo-cli/2026.12.5", digest = "sha256:c8b8d7c9384b9b7ca8e6bdf964a5397f155569874c0258c7c9a9c8ed95c696f0" }
 backend = "npm:@celigo/celigo-cli"
 specifiers = ["latest"]
 
 [[tools."npm:@earendil-works/pi-coding-agent"]]
-version = "1.10.0"
-aube = { path = "locks/npm-earendil-works-pi-coding-agent/1.10.0", digest = "sha256:06c98e6019beab84bc3622fcf51d0648538c28cdb780a99b14569ca2c3cf2a86" }
+version = "1.12.0"
+aube = { path = "locks/npm-earendil-works-pi-coding-agent/1.12.0", digest = "sha256:bfd68c6c5299ee5763c68699be53cb32acb9bbfbfdf9c1ec1d3f82798e8c5fc1" }
 backend = "npm:@earendil-works/pi-coding-agent"
 specifiers = ["latest"]
 
@@ -213,8 +213,8 @@ backend = "npm:pyright"
 specifiers = ["latest"]
 
 [[tools."npm:svelte-language-server"]]
-version = "0.19.2"
-aube = { path = "locks/npm-svelte-language-server/0.19.2", digest = "sha256:ce06a187f3a756de290674f91f2826f3d24d923f15f7d63ff3469b27120f7d83" }
+version = "0.19.3"
+aube = { path = "locks/npm-svelte-language-server/0.19.3", digest = "sha256:4ab0314525932b68fb527a75ed352efa6a096f286a268ef97fa60b8873a463df" }
 backend = "npm:svelte-language-server"
 specifiers = ["latest"]
 
@@ -237,14 +237,14 @@ specifiers = ["latest"]
 repository = "github.com/redhat-developer/yaml-language-server"
 
 [[tools.pnpm]]
-version = "12.30.1"
+version = "12.31.0"
 backend = "aqua:pnpm/pnpm"
 specifiers = ["latest"]
 
 [tools.pnpm."platforms.macos-arm64"]
-checksum = "sha256:b122680cd2a0c6278567d03318348d4bc7236f59d51b4e875ee433386a6df747"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/894790862"
+checksum = "sha256:c8163d4856716a7bd40c0048901d6203e139da62bc113339182fdfdeed9270f9"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/937693178"
 provenance = "github-attestations"
 
 [[tools.yarn]]
