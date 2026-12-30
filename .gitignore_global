@@ -5,6 +5,7 @@
 .pi/agent/models-store.json
 .pi/agent/npm/
 .pi/agent/pi-subagents/
+.pi/agent/pi-herdsman/
 .pi/agent/pi-web-access/
 .pi/agent/sessions/
 .pi/agent/extensions/herdr-agent-state.ts
