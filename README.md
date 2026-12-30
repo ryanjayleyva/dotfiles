@@ -1,4 +1,4 @@
-# dotfiles-macos
+# dotfiles
 
 ![Dotfiles Preview](assets/dotfiles-preview.png)
 

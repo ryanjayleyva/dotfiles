@@ -1,4 +1,4 @@
-title = "dotfiles-macos gitleaks config"
+title = "dotfiles gitleaks config"
 
 # Extend the default rules because they already cover known keys, tokens and private keys
 [extend]

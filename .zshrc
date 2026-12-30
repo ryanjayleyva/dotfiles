@@ -70,8 +70,8 @@ compinit -C -d "$ZSH_CACHE_DIR/zcompdump"
 # Register aliases
 alias vim="nvim"
 
-# Neovim in a container (image built from ~/dotfiles-macos/docker/nvim).
-# Requires: colima start && docker buildx build --load -t nvim-dev ~/dotfiles-macos/docker/nvim
+# Neovim in a container (image built from ~/dotfiles/docker/nvim).
+# Requires: colima start && docker buildx build --load -t nvim-dev ~/dotfiles/docker/nvim
 vvim() {
   docker run --rm -it \
     -v "$PWD":/workspace \

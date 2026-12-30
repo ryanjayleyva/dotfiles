@@ -2,8 +2,9 @@
 
 set -euo pipefail
 
-DOTFILES_DIR="${DOTFILES_DIR:-$HOME/dotfiles-macos}"
-DOTFILES_SLUG="ryanjayleyva/dotfiles-macos"
+DOTFILES_SLUG="ryanjayleyva/dotfiles"
+# Slug before the GitHub repo rename. Old clones keep this in origin.
+DOTFILES_OLD_SLUG="ryanjayleyva/dotfiles-macos"
 DOTFILES_REPO="https://github.com/$DOTFILES_SLUG.git"
 
 # Pin the versions
@@ -11,6 +12,17 @@ UV_VERSION="0.14.0"
 MISE_VERSION="v2026.12.14"
 
 CURRENT_STEP="startup"
+
+# Reuse a pre-rename ~/dotfiles-macos clone instead of cloning a second copy
+if [[ -z "${DOTFILES_DIR:-}" ]]; then
+  if [[ ! -e "$HOME/dotfiles" && -e "$HOME/dotfiles-macos/.git" ]]; then
+    DOTFILES_DIR="$HOME/dotfiles-macos"
+    printf 'Warning: using legacy checkout %s. Rename it to ~/dotfiles when convenient.\n' \
+      "$DOTFILES_DIR" >&2
+  else
+    DOTFILES_DIR="$HOME/dotfiles"
+  fi
+fi
 
 warn() {
   printf 'Warning: %s\n' "$*" >&2
@@ -80,10 +92,14 @@ clone_dotfiles() {
 verify_checkout() {
   local file commit origin
 
-  # Match the slug so HTTPS and SSH remotes both pass
+  # Match the slug so HTTPS and SSH remotes both pass. The old slug is still
+  # accepted because GitHub redirects it after the rename.
   origin="$(git -C "$DOTFILES_DIR" remote get-url origin)"
-  if [[ "$origin" != *"$DOTFILES_SLUG"* ]]; then
+  if [[ "$origin" != *"$DOTFILES_SLUG"* && "$origin" != *"$DOTFILES_OLD_SLUG"* ]]; then
     die "$DOTFILES_DIR tracks $origin, not $DOTFILES_SLUG. Move it aside."
+  fi
+  if [[ "$origin" == *"$DOTFILES_OLD_SLUG"* ]]; then
+    warn "origin still uses $DOTFILES_OLD_SLUG. Run: git -C $DOTFILES_DIR remote set-url origin $DOTFILES_REPO"
   fi
 
   for file in Brewfile .stow-local-ignore .config/mise/config.toml .config/mise/mise.lock; do
