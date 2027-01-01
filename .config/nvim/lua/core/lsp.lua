@@ -32,6 +32,7 @@ vim.lsp.enable({
 	'tombi',
 	'vtsls',
 	'yamlls',
+	'zls',
 })
 
 vim.diagnostic.config({
