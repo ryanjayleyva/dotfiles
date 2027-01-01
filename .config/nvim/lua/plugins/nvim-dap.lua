@@ -51,6 +51,24 @@ local c_configs = {
 dap.configurations.c = c_configs
 dap.configurations.cpp = c_configs
 
+dap.configurations.zig = {
+	{
+		type = 'codelldb',
+		request = 'launch',
+		name = 'Debug Executable',
+		-- Prompt for the binary because its name comes from build.zig
+		program = function()
+			return vim.fn.input(
+				'Executable: ',
+				vim.fn.getcwd() .. '/zig-out/bin/',
+				'file'
+			)
+		end,
+		cwd = '${workspaceFolder}',
+		stopOnEntry = false,
+	},
+}
+
 dap.configurations.go = {
 	{
 		type = 'go',
