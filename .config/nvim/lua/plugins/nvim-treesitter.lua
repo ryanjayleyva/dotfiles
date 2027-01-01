@@ -33,6 +33,7 @@ local parsers = {
 	'tsx',
 	'typescript',
 	'yaml',
+	'zig',
 }
 
 vim.api.nvim_create_autocmd('FileType', {
@@ -66,6 +67,7 @@ vim.api.nvim_create_autocmd('FileType', {
 		'typescript',
 		'typescriptreact',
 		'yaml',
+		'zig',
 	},
 	callback = function(event)
 		-- Ignore errors because the parser may still be installing
