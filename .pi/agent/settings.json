@@ -1,10 +1,10 @@
 {
   "$schema": "https://pi.dev/schemas/settings.schema.json",
   "theme": "system",
-  "defaultProvider": "anthropic",
-  "defaultModel": "claude-sonnet-5-5",
+  "defaultProvider": "deepseek",
+  "defaultModel": "deepseek-flash",
   "modelThinkingLevels": {
-    "anthropic/claude-sonnet-5-5": "medium"
+    "deepseek/deepseek-chat": "high"
   },
   "quietStartup": true,
   "hideThinkingBlock": true,
@@ -38,7 +38,7 @@
   "lastChangelogVersion": "1.12.0",
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
-    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.9.0",
-    "{\"source\":\"npm:pi-herdsman\",\"scope\":\"user\"}": "0.62.0"
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.9.2",
+    "{\"source\":\"npm:pi-herdsman\",\"scope\":\"user\"}": "0.63.0"
   }
 }
