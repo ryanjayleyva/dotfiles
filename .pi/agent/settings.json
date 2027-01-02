@@ -4,7 +4,7 @@
   "defaultProvider": "deepseek",
   "defaultModel": "deepseek-flash",
   "modelThinkingLevels": {
-    "deepseek/deepseek-chat": "high"
+    "deepseek/deepseek-flash": "high"
   },
   "quietStartup": true,
   "hideThinkingBlock": true,
